@@ -56,7 +56,7 @@ The downstream accepted-priority list was not modified because the defect was lo
 | Low priority case | Accepted by Operations | Case accepted and Operations reference created | Pass |
 | High priority case | Accepted by Operations | Case accepted and Operations reference created | Pass |
 | Urgent priority case | Accepted by Operations | Case accepted after being translated to CRITICAL | Pass |
-| Missing customer name | Rejected by API | API returned HTTP 400 with a required-fields error | Pass |
+| Missing customer name through API | Rejected by API | HTTP 400 returned with required-fields error | Pass |
 
 ## Possible follow-up improvement
 
